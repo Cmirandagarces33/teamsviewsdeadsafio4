@@ -15,5 +15,5 @@
 ## 3. Dominio .xyz
 En Pages → Custom domains → agrega tu dominio y sigue las instrucciones de DNS.
 
-## Probar sin API
+## Probar sin API (gratis)
 Abre `index.html?demo` para ver la página con datos falsos (necesita servirse por http, no doble clic).
