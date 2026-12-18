@@ -1,4 +1,4 @@
-# Teams Views Deadsafio — pasos para ponerlo en línea (gratis)
+# Teams Views Deadsafio — pasos para ponerlo en línea
 
 ## 1. Credenciales de Kick (gratis)
 1. Entra a kick.com con tu cuenta → Configuración → pestaña **Developer** (pide tener 2FA activado).
